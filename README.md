@@ -1,16 +1,18 @@
-![A warm circle of light above flowing blue contours](./assets/horizon.png)
+## From issue to pull request with my laptop off
 
-## Selected projects
+I'm designing [Yaknap](https://github.com/mlznlv/yaknap), a self-hosted system for AI coding agents.
+My first goal is to hand off one issue in the evening and wake up to a pull request I can review.
 
-**[Proxmox IaC Toolkit](https://github.com/mlznlv/proxmox-iac-toolkit)**<br>
-Create virtual machines and containers from reusable building blocks.
-The [deployment example](https://github.com/mlznlv/proxmox-iac-toolkit/blob/main/examples/separate-consumer-repository/README.md)
-shows how to keep your own settings separate.
+Before I merge, I want to be able to answer three questions.
 
-**[Dotfiles](https://github.com/mlznlv/dotfiles)**<br>
-Pick a shell profile, [preview the changes](https://github.com/mlznlv/dotfiles/blob/master/docs/user-guide/README.md),
-and apply only the parts you want.
+- What could the agent read or change?
+- Which checks ran against the exact commit I'm reviewing?
+- If the agent stopped halfway through, what would happen on a retry?
 
-**[Yaknap](https://github.com/mlznlv/yaknap)** · In design<br>
-A self-hosted way to coordinate coding agents. The [design](https://github.com/mlznlv/yaknap/blob/main/docs/architecture.md)
-sets out what each agent can do and how its work gets checked.
+Yaknap is still in design. Explore the [architecture](https://github.com/mlznlv/yaknap/blob/main/docs/architecture.md)
+and [roadmap](https://github.com/mlznlv/yaknap/blob/main/docs/roadmap.md).
+
+### Other projects
+
+- [Proxmox IaC Toolkit](https://github.com/mlznlv/proxmox-iac-toolkit) helps you create repeatable environments for virtual machines and containers.
+- [Dotfiles](https://github.com/mlznlv/dotfiles) lets you preview changes to your shell setup before applying them.
